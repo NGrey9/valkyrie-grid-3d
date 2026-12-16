@@ -1,0 +1,2 @@
+# Optional for live .jsonl.zst GRID telemetry streaming (synthetic demo runs on Python stdlib alone)
+zstandard>=0.23.0
